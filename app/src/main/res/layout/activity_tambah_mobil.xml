@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="16dp"
+            android:gravity="center"
+            android:text="Tambah Data Mobil"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/editkode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Kode Mobil"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/editmerek"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Merk"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/edittype"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Type"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/editwarna"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Warna"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/editharga"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Harga"
+            android:inputType="number" />
+
+        <Button
+            android:id="@+id/tombolpilihfoto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Pilih Foto" />
+
+        <ImageView
+            android:id="@+id/imgPreview"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginTop="8dp"
+            android:background="#EEEEEE"
+            android:contentDescription="Foto mobil"
+            android:scaleType="centerCrop" />
+
+        <Button
+            android:id="@+id/tombolsimpan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Simpan" />
+    </LinearLayout>
+</ScrollView>

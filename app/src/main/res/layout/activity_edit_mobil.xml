@@ -1,0 +1,57 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/editmerk"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?android:attr/editTextBackground"
+        android:backgroundTint="#000000"
+        android:hint="Merk Mobil"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/editType"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?android:attr/editTextBackground"
+        android:backgroundTint="#000000"
+        android:hint="Type Mobil"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/editWarna"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?android:attr/editTextBackground"
+        android:backgroundTint="#000000"
+        android:hint="Warna Mobil"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/editharga"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?android:attr/editTextBackground"
+        android:backgroundTint="#000000"
+        android:hint="Harga Mobil"
+        android:inputType="number" />
+
+    <Button
+        android:id="@+id/tombolupdate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Update"
+        android:backgroundTint="#D0BCFF"/>
+
+    <Button
+        android:id="@+id/tombolbatal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cancel"
+        android:backgroundTint="#D0BCFF"/>
+
+</LinearLayout>

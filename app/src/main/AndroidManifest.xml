@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="PenjualanMobil"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.PenjualanMobil"
+        android:usesCleartextTraffic="true">
+
+
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Sales home (level 1) -->
+        <activity android:name=".MainActivity" />
+
+        <!-- Manager home (level 2) -->
+        <activity android:name=".BerandaManagerActivity" />
+
+        <!-- Laporan (cash, kredit, cicilan) -->
+        <activity android:name=".Laporanactivity" />
+
+        <!-- Mobil -->
+        <activity android:name=".DataMobilActivity" />
+        <activity android:name=".EditMobilActivity" />
+        <activity android:name=".TambahDataMobilActivity" />
+
+        <!-- Pembeli -->
+        <activity android:name=".DataPembeliActivity" />
+        <activity android:name=".TambahDataPembeliActivity" />
+        <activity android:name=".EditPembeliActivity" />
+
+        <!-- Paket -->
+        <activity android:name=".DataPaketActivity" />
+        <activity android:name=".TambahDataPaketActivity" />
+        <activity android:name=".EditPaketActivity" />
+
+        <!-- Beli Cash -->
+        <activity android:name=".DataBeliCashActivity" />
+        <activity android:name=".TambahDataBeliCashActivity" />
+        <activity android:name=".EditBeliCashActivity" />
+
+        <!-- Beli Kredit -->
+        <activity android:name=".DataBeliKreditActivity" />
+        <activity android:name=".TambahDataKreditActivity" />
+        <activity android:name=".EditKreditActivity" />
+
+        <!-- Bayar Cicilan -->
+        <activity android:name=".DataBayarCicilanActivity" />
+        <activity android:name=".TambahDataBayarCicilanActivity" />
+        <activity android:name=".EditCicilanActivity" />
+    </application>
+
+</manifest>

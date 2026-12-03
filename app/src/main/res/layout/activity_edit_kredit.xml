@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:layout_marginBottom="20dp"
+            android:gravity="center"
+            android:text="Edit Data Beli Kredit"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/editKodeKredit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:enabled="false"
+            android:hint="Kode Kredit"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/editKtp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="KTP Pembeli"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/editKodePaket"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Kode Paket"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/editKodeMobil"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Kode Mobil"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/editTglKredit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Tanggal Kredit (YYYY-MM-DD)"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/editBayarKredit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Bayar Kredit"
+            android:inputType="number" />
+
+        <Button
+            android:id="@+id/tombolupdate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="#D0BCFF"
+            android:text="Update" />
+
+        <Button
+            android:id="@+id/tombolbatal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#D0BCFF"
+            android:text="Batal" />
+    </LinearLayout>
+</ScrollView>
